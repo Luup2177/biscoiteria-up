@@ -24,9 +24,9 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
  
 **Base do projeto**
 - [x] Repositório criado no GitHub
-- [ ] Estrutura de pastas completa
-- [ ] Arquivos organizados dentro das pastas
-- [ ] `.gitignore` configurado
+- [x] Estrutura de pastas completa
+- [x] Arquivos organizados dentro das pastas
+- [x] `.gitignore` configurado
 - [ ] `database/database.sql` criado
 - [ ] `config.example.php` criado
 **Páginas**
@@ -57,6 +57,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 | Data | O que mudou |
 |---|---|
 | 24/11/2026 | Estrutura inicial do repositório e do README |
+| 06/12/2026 | Estrutura inicial das pastas e organização de arquivos |
  
 ---
  
@@ -73,7 +74,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 |---|---|
 | Home | Apresentação da biscoiteria e acesso ao pedido |
 | Pagamento | Informações de pagamento |
-| Login | Acesso de clientes (não obrigatório para pedir) |
+| Login | Acesso de clientes a suas compras passadas |
 | Contatos | Contatos e redes da biscoiteria |
  
 ## 📁 Estrutura de pastas
