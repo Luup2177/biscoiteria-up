@@ -13,8 +13,8 @@ Site de pedidos da Biscoiteria UP. O cliente descreve o que deseja (ocasião, da
 | Etapa | Situação |
 |---|---|
 | Estrutura de pastas e repositório | 🟢 Concluído |
-| Páginas do site | 🔴 A fazer |
-| Back-end (PHP + MySQL) | 🟡 Em andamento |
+| Páginas do site | 🟡 Em andamento |
+| Back-end (PHP + MySQL) |  🔴 A fazer |
 | Pedidos (formulário, banco, WhatsApp, pagamento) | 🔴 A fazer |
 | Testes e ajustes finais | 🔴 A fazer |
 
@@ -34,7 +34,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 
 **Páginas**
 
-- [ ] Home (`index.html`)
+- [x] Home (`index.html`)
 - [ ] Pagamento
 - [ ] Login
 - [ ] Contatos
@@ -63,7 +63,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 
 **Conteúdo do site**
 
-- [ ] Introdução "quem sou eu"
+- [x] Introdução "quem sou eu"
 - [ ] Menu de preços
 - [ ] Inspirações por categoria
 
@@ -76,7 +76,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 
 **Finalização**
 
-- [ ] Responsividade (celular, tablet e desktop)
+- [x] Responsividade (celular, tablet e desktop)
 - [ ] Validações de formulário
 - [ ] Proteção contra SQL injection (prepared statements)
 - [ ] Teste com 10 acessos simultâneos
@@ -91,6 +91,7 @@ Legenda: 🟢 Concluído · 🟡 Em andamento · 🔴 A fazer
 | 24/11/2026 | Estrutura inicial do repositório e do README |
 | 06/12/2026 | Estrutura inicial das pastas e organização de arquivos |
 | 06/12/2026 | Requisitos, perfis de acesso, fluxo do pedido e diagrama de casos de uso documentados |
+| 10/12/2026 | Estruturação básica CSS e HTML página Home e começo da criação das outras páginas |
 
 ---
 
