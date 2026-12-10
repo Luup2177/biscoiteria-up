@@ -1,23 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biscoiteria UP</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../src/assets/css/home.css">
 </head>
 
 <body>
     <!-- NAV -->
      <nav>
-        <img src="../src/assets/images/logo.png" alt="Logo da Biscoiteria UP" class="nav-logo">
+        <img src="assets/images/fundo-teste.jpg" alt="Logo da Biscoiteria UP" class="nav-logo">
         <a href="#home" class="nav-link">Biscoiteria <span>UP</span></a>
         <ul class="nav-links">
             <li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#login" class="nav-link">Login</a></li>
+            <li><a href="#about" class="nav-link">Sobre</a></li>
             <li><a href="#products" class="nav-link">Produtos</a></li>
             <li><a href="#contact" class="nav-link">Contato</a></li>
-            <li><button href="#payments" class="nav-cart">Pagamentos</button></li>
+            <li><a href="#login" class="nav-link">Login</a></li>
+            <li>
+                <a href="pages/pagamentos.html" class="nav-cart" aria-label="Pagamentos">
+                    <span>Pagamentos</span>
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="21" r="1"></circle>
+                        <circle cx="19" cy="21" r="1"></circle>
+                        <path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5"></path>
+                    </svg>
+                </a>
+            </li>
         </ul>
      </nav>
 
@@ -30,8 +40,77 @@
             <button href="#products" class="btn-principal">Venha ver um pouco dos nossos trabalhos!</button>
         </div>
         <div class="hero-image">
-            <img src="../src/assets/images/hero-image.png" alt="Imagem de biscoitos artesanais">
+            <img src="assets/images/fundo-teste.jpg" alt="Imagem de biscoitos artesanais">
         </div>
      </section>
+
+     <!--Sobre-->
+     <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-image">
+                <img src="assets/images/fundo-teste.jpg" alt="Imagem da Fabi , criadora da Biscoiteria UP">
+            </div>
+            <h2>Um pouco da nossa história!</h2>
+            <h3>A Biscoiteria Up começou com o meu filho , Luigi , que começou a vender biscoitos e cookie no colégio para comprar um computador . Percebi que eu tinha uma paixão por criar biscoitos artesanais e decidi seguir em frente e tornar isso um negócio de familia</h3>
+        </div>
+        <div class="about-details" >
+            <div class="about-detail">
+                <h4>Objetivos</h4>
+                <p>Oferecer biscoitos artesanais de alta qualidade, feitos com ingredientes frescos e naturais, proporcionando uma experiência única e deliciosa para nossos clientes.</p>
+            </div>
+            <div class="about-detail">
+                <h4>Ingredientes</h4>
+                <p>Utilizamos apenas os melhores ingredientes, frescos e naturais, para garantir a qualidade e o sabor excepcionais de nossos biscoitos artesanais.</p>
+            </div>
+            <div class="about-detail">
+                <h4>Compromisso</h4>
+                <p>Nosso compromisso é com a satisfação do cliente, oferecendo produtos de alta qualidade, atendimento personalizado e entrega pontual.</p>
+            </div>
+        </div>
+     </section>
+
+        <!-- Produtos Fixos-->
+        <section id="products" class="products">
+            <h2>Nossos Produtos</h2>
+            <div class="product-list">
+                <div class="product-item">
+                    <img src="assets/images/fundo-teste.jpg" alt="Biscoito decorado com tema de aniversário">
+                    <h3>Biscoito Decorado</h3>
+                    <p>Deliciosos biscoitos decorados para todas as ocasiões, feitos com ingredientes frescos e naturais.</p>
+                </div>
+                <div class="product-item">
+                    <img src="assets/images/fundo-teste.jpg" alt="Cookie artesanal com gotas de chocolate">
+                    <h3>Cookie Artesanal</h3>
+                    <p>Nossos cookies artesanais são macios por dentro e crocantes por fora, com uma variedade de sabores irresistíveis.</p>
+                </div>
+                <div class="product-item">
+                    <img src="assets/images/fundo-teste.jpg" alt="Biscoito temático para festas infantis">
+                    <h3>Biscoito Temático</h3>
+                    <p>Perfeitos para festas infantis, nossos biscoitos temáticos são feitos sob encomenda e personalizados de acordo com o tema da festa.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!--Personalizados -->
+        <section id="custom-products" class="custom-products">
+            <h2>Produtos Personalizados</h2>
+            <div class="custom-product-list">
+                <div class="custom-product-item">
+                    <img src="assets/images/fundo-teste.jpg" alt="Biscoito personalizado com nome do cliente">
+                    <h3>Biscoito Personalizado</h3>
+                    <p>Crie biscoitos personalizados com nomes, mensagens ou desenhos especiais para tornar qualquer ocasião ainda mais memorável.</p>
+                </div>
+                <div class="custom-product-item">
+                    <img src="assets/images/fundo-teste.jpg" alt="Cookie personalizado com tema de casamento">
+                    <h3>Cookie Personalizado</h3>
+                    <p>Nossos cookies personalizados são perfeitos para casamentos, aniversários e eventos especiais, feitos sob encomenda para atender às suas necessidades.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Biscoiteria Artesanal. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>

@@ -1,0 +1,318 @@
+/* ===== Biscoiteria UP — Home ===== */
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Courgette&family=Nunito+Sans:wght@400;600;700&display=swap');
+
+:root {
+    --creme-baunilha: #F8EFE7;
+    --bege-biscoito: #E8D9D2;
+    --rosa-pessego: #EFC1AF;
+    --taupe-caramelo: #B59983;
+    --bege-cogumelo: #C9B8AD;
+    --marrom-cacau: #604435;
+    --marrom-cafe: #887365;
+    --verde-salvia: #95C2B4;
+
+    --font-titulos: 'Berkshire Swash', cursive;
+    --font-logo: 'Courgette', cursive;
+    --font-textos: 'Nunito Sans', sans-serif;
+
+    /* margem lateral: centraliza o conteúdo em até 1100px */
+    --lateral: max(1.25rem, (100% - 1100px) / 2);
+}
+
+/* ===== Base ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-textos);
+    line-height: 1.6;
+    color: var(--marrom-cacau);
+    background: var(--creme-baunilha);
+}
+
+img { display: block; max-width: 100%; }
+
+h1, h2, h3, h4 {
+    font-family: var(--font-titulos);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+
+section { scroll-margin-top: 5rem; }
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--marrom-cacau);
+    outline-offset: 3px;
+}
+
+/* ===== Navegação ===== */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem var(--lateral);
+    background: var(--creme-baunilha);
+    border-bottom: 1px solid var(--bege-biscoito);
+}
+
+.nav-logo { width: 56px; height: 56px; object-fit: contain; }
+
+/* nome da marca */
+nav > .nav-link {
+    margin-right: auto;
+    font-family: var(--font-titulos);
+    font-size: 1.6rem;
+}
+
+.nav-link { color: var(--marrom-cacau); text-decoration: none; }
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    font-weight: 600;
+}
+
+.nav-links .nav-link { border-bottom: 2px solid transparent; }
+.nav-links .nav-link:hover { border-color: var(--rosa-pessego); }
+
+/* ===== Botões ===== */
+.nav-cart, .btn-principal {
+    display: inline-block;
+    font: 700 1rem var(--font-textos);
+    color: var(--marrom-cacau);
+    background: var(--rosa-pessego);
+    border: 2px solid var(--rosa-pessego);
+    border-radius: 999px;
+    padding: 0.5rem 1.25rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.nav-cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 150px;
+    height: 44px;
+    padding: 0;
+}
+
+.nav-cart svg { width: 22px; height: 22px; }
+
+.btn-principal { padding: 0.8rem 1.6rem; }
+
+.nav-cart:hover, .btn-principal:hover {
+    background: transparent;
+    border-color: var(--marrom-cacau);
+}
+
+/* ===== Hero ===== */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem var(--lateral);
+}
+
+.hero h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); }
+
+.hero h2 {
+    font: 700 1.25rem/1.4 var(--font-textos);
+    margin-top: 1rem;
+}
+
+.hero h3 {
+    font: 400 1.05rem/1.6 var(--font-textos);
+    max-width: 45ch;
+    margin: 0.5rem 0 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 45% 55% 50% 50% / 55% 50% 50% 45%; /* formato de massa */
+    background: var(--bege-biscoito);
+}
+
+/* ===== Sobre ===== */
+.about {
+    padding: 4rem var(--lateral);
+    background: var(--bege-biscoito);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-rows: 1fr 1fr;
+    column-gap: 3rem;
+}
+
+.about-image { grid-row: 1 / 3; }
+
+.about-image img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 200px 200px 16px 16px;
+    background: var(--bege-cogumelo);
+}
+
+.about-content h2 { align-self: end; margin-bottom: 1rem; }
+
+.about-content h3 {
+    font: 400 1.1rem/1.8 var(--font-textos);
+    max-width: 55ch;
+}
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.about-detail {
+    border-top: 4px solid var(--verde-salvia);
+    padding-top: 1rem;
+}
+
+.about-detail h4 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+
+/* ===== Produtos e personalizados ===== */
+.products, .custom-products {
+    padding: 4rem var(--lateral);
+    text-align: center;
+}
+
+.custom-products { padding-top: 1rem; }
+
+.product-list, .custom-product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.product-item, .custom-product-item {
+    flex: 1 1 260px;
+    max-width: 350px;
+    overflow: hidden;
+    background: var(--bege-biscoito);
+    border-radius: 20px;
+}
+
+.custom-product-item { max-width: 460px; }
+
+.product-item img, .custom-product-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: var(--bege-cogumelo);
+}
+
+.product-item h3, .custom-product-item h3 {
+    font-size: 1.4rem;
+    margin: 1.25rem 1.25rem 0.5rem;
+}
+
+.product-item p, .custom-product-item p { padding: 0 1.25rem 1.5rem; }
+
+/* ===== Rodapé com borda ondulada ===== */
+footer {
+    position: relative;
+    margin-top: 3rem;
+    padding: 2rem var(--lateral);
+    text-align: center;
+    color: var(--creme-baunilha);
+    background: var(--marrom-cacau);
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: 16px;
+    background: radial-gradient(circle at 50% 100%, var(--marrom-cacau) 15px, transparent 16px) 0 0 / 32px 16px repeat-x;
+}
+
+/* ===== Layout do mockup ===== */
+.hero {
+    position: relative;
+    grid-template-columns: 1fr;
+    min-height: 460px;
+    overflow: hidden;
+}
+.hero-content { position: relative; z-index: 1; max-width: 480px; }
+.hero .hero-eyebrow {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+.hero h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.hero h3 { margin: 1rem 0 1.5rem; max-width: 38ch; }
+
+/* foto à direita, até a borda, esfumando no fundo */
+.hero-image { position: absolute; inset: 0 0 0 40%; }
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    border-radius: 0;
+    background: var(--bege-biscoito);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 35%);
+    mask-image: linear-gradient(to right, transparent, #000 35%);
+}
+
+.products h2::before, .products h2::after {
+    content: "♥";
+    margin: 0 1rem;
+    font-size: 0.6em;
+    vertical-align: middle;
+    color: var(--rosa-pessego);
+}
+.footer-logo { font: 2rem var(--font-titulos); }
+
+/* ===== Responsivo ===== */
+@media (max-width: 768px) {
+    nav { position: static; justify-content: center; }
+    nav > .nav-link { margin-right: 0; }
+    .nav-links { width: 100%; justify-content: center; gap: 1rem; }
+
+    .hero-image { position: static; order: -1; height: 260px; }
+    .hero-image img { -webkit-mask-image: none; mask-image: none; border-radius: 20px; }
+    .hero-content { max-width: none; }
+
+    .hero {
+        padding-top: 2rem;
+        text-align: center;
+    }
+    .hero h3 { margin-inline: auto; }
+
+    .about-content { display: block; text-align: center; }
+    .about-image { max-width: 280px; margin: 0 auto 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+}
